@@ -1,9 +1,9 @@
-fastapi==0.141.1
-sqlmodel==0.0.47
-uvicorn==0.54.0
-bcrypt==5.0.0
-cryptography==50.0.1
-pyotp==2.10.0
+fastapi==0.165.0
+sqlmodel==0.0.50
+uvicorn==0.55.0
+bcrypt==5.1.0
+cryptography==51.0.0
+pyotp==2.12.3
 qrcode==8.2
 ldap3==2.9.1
-PyJWT==2.15.0
+PyJWT==2.15.1
