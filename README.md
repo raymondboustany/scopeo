@@ -239,10 +239,10 @@ Au premier lancement, l'accueil ne propose que la création du **profil administ
 <summary>État des textes et délais de notification retenus</summary>
 <br>
 
-| Texte | Référence | État au 24 septembre 2026 |
+| Texte | Référence | État au 2 décembre 2026 |
 |---|---|---|
 | RGPD | Règlement (UE) 2016/679 | Applicable depuis le 25 mai 2018 |
-| NIS2 | Directive (UE) 2022/2555 | Non transposée en France ; projet de loi résilience examiné à partir du 7 octobre 2026. Exigences détaillées par le ReCyF v2.5, document de travail susceptible d'évoluer avant le décret d'application |
+| NIS2 | Directive (UE) 2022/2555 | Non transposée en France ; projet de loi résilience adopté par l'Assemblée nationale le 17 novembre 2026, en attente de la commission mixte paritaire. Exigences détaillées par le ReCyF v2.5, document de travail susceptible d'évoluer avant le décret d'application |
 | DORA | Règlement (UE) 2022/2554 | Applicable depuis le 17 janvier 2025 |
 | CRA | Règlement (UE) 2024/2847 | Signalement (art. 14) depuis le 11 septembre 2026 ; application complète le 11 décembre 2027 |
 | AI Act | Règlement (UE) 2024/1689, modifié par le règlement (UE) 2026/1744 | Pratiques interdites et maîtrise de l'IA depuis le 2 février 2025 ; application générale depuis le 2 août 2026 ; systèmes à haut risque le 2 décembre 2027 (annexe III) et le 2 août 2028 (annexe I) |
@@ -558,10 +558,10 @@ At first launch, the home page only offers to create the **administrator profile
 <summary>Status of the texts and notification deadlines</summary>
 <br>
 
-| Text | Reference | Status on 24 September 2026 |
+| Text | Reference | Status on 2 December 2026 |
 |---|---|---|
 | GDPR | Regulation (EU) 2016/679 | Applicable since 25 May 2018 |
-| NIS2 | Directive (EU) 2022/2555 | Not yet transposed in France; resilience bill debated from 7 October 2026. Requirements detailed by the ReCyF v2.5, a working document that may change before the implementing decree |
+| NIS2 | Directive (EU) 2022/2555 | Not yet transposed in France; resilience bill adopted by the National Assembly on 17 November 2026, awaiting the joint committee of both chambers. Requirements detailed by the ReCyF v2.5, a working document that may change before the implementing decree |
 | DORA | Regulation (EU) 2022/2554 | Applicable since 17 January 2025 |
 | CRA | Regulation (EU) 2024/2847 | Reporting (Art. 14) since 11 September 2026; full application on 11 December 2027 |
 | AI Act | Regulation (EU) 2024/1689, amended by Regulation (EU) 2026/1744 | Prohibitions and AI literacy since 2 February 2025; general application since 2 August 2026; high-risk systems on 2 December 2027 (Annex III) and 2 August 2028 (Annex I) |

@@ -19,7 +19,7 @@
     "acts": [
       ["EDPB guidelines", "Body of guidelines from the European Data Protection Board (security, breaches, transfers, impact assessment)", "Not legally binding, but the reference doctrine of the supervisory authorities."],
       ["Decision (EU) 2021/914", "Standard contractual clauses for transfers of data to third countries", null],
-      ["Digital Omnibus, COM(2025) 837", "Proposal for a regulation amending the GDPR, the ePrivacy directive, NIS2 and DORA", "Data strand still under negotiation as of 24 September 2026. The EDPB and EDPS issued joint opinion 2/2026 on 11 February 2026. To watch: definition of personal data, cookie regime, legal basis of legitimate interest."]
+      ["Digital Omnibus, COM(2025) 837", "Proposal for a regulation amending the GDPR, the ePrivacy directive, NIS2 and DORA", "Data strand still under negotiation as of 2 December 2026: the Council adopted its position on 21 October 2026, the European Parliament has not yet adopted its own and negotiations between the two have not started. The EDPB and EDPS issued joint opinion 2/2026 on 11 February 2026. To watch: definition of personal data, cookie regime, legal basis of legitimate interest."]
     ]
   },
   "NIS2": {
@@ -32,8 +32,8 @@
     "euAuthorities": ["ENISA", "NIS Cooperation Group", "CSIRTs network"],
     "frAuthorities": ["ANSSI"],
     "frenchStatus": {
-      "label": "Not transposed as of 24 September 2026",
-      "note": "The bill on the resilience of critical infrastructure and strengthening cybersecurity, tabled in the Senate on 15 October 2024, was adopted there at first reading on 12 March 2025, then adopted by a special committee of the National Assembly on 10 September 2025. The Conference of Presidents of 22 September 2026 scheduled the plenary debate from 7 October 2026. France remains late in transposing; ANSSI has nonetheless published the ReCyF, which sets out the expected security objectives."
+      "label": "Not transposed as of 2 December 2026",
+      "note": "The bill on the resilience of critical infrastructure and strengthening cybersecurity, tabled in the Senate on 15 October 2024, was adopted there at first reading on 12 March 2025, then adopted by a special committee of the National Assembly on 10 September 2025. Debated in plenary on 9 and 10 November 2026, it was adopted at first reading by the National Assembly on 17 November 2026 (464 votes to 64), after Article 16 bis on encryption was deleted. A joint committee of both chambers was convened on 24 November 2026; its meeting date is not yet known. France remains late in transposing; ANSSI has nonetheless published the ReCyF, which sets out the expected security objectives."
     },
     "sanctions": {
       "NIS2-EE": ["Essential entity: €10M or 2% of worldwide turnover", "Article 34(4)", "Minimum cap Member States must provide for breaches of Articles 21 and 23. National law may go further."],
@@ -43,7 +43,8 @@
     "acts": [
       ["Implementing Regulation (EU) 2024/2690", "Technical and methodological requirements for risk-management measures, and cases in which an incident is considered significant, for certain digital providers", "In force since 7 November 2024. Covers DNS service providers, TLD registries, cloud computing, data centres, content delivery networks, managed and managed security services, online marketplaces, search engines, social networks and trust service providers. For these actors, it replaces case-by-case assessment with quantified thresholds."],
       ["ENISA Technical Implementation Guidance", "Technical implementation guide for Implementing Regulation 2024/2690", "170 pages turning each requirement into operational measures and examples of expected evidence."],
-      ["ReCyF v2.5", "French cyber framework (Référentiel Cyber France): security objectives and acceptable means of compliance", "Published by ANSSI. Turns NIS2 into 20 security objectives and 152 acceptable means of compliance, with separate applicability for important and essential entities. Working document until the transposition act and its decrees are published."]
+      ["ReCyF v2.5", "French cyber framework (Référentiel Cyber France): security objectives and acceptable means of compliance", "Published by ANSSI. Turns NIS2 into 20 security objectives and 152 acceptable means of compliance, with separate applicability for important and essential entities. Working document until the transposition act and its decrees are published."],
+      ["COM(2026) 13", "Proposal for a directive amending NIS2: simplification measures and alignment with the Cybersecurity Act", "Presented with the revision of the Cybersecurity Act (COM(2026) 11). As of 2 December 2026, the European Parliament ITRE committee has not yet voted and the Council has not adopted a position. The text may still change: Directive (EU) 2022/2555 and its national transposition remain the reference."]
     ],
     "framework": "NIS2 requirements are detailed and structured by ANSSI's French cyber framework (Référentiel Cyber France, ReCyF), which turns the directive's objectives into actionable measures for French entities. Working document, liable to change before the implementing decree is published."
   },
@@ -116,7 +117,7 @@
       "AIACT-T3": ["Incorrect information: €7.5M or 1% of worldwide turnover", "Article 99(5)", "Supplying incorrect, incomplete or misleading information to notified bodies or national competent authorities."]
     },
     "acts": [
-      ["Regulation (EU) 2026/1744", "Digital Omnibus on AI: simplification and postponed timetable for high-risk systems", "Published in the OJ on 24 July 2026, in force on 27 July 2026. Postpones Annex III high-risk systems to 2 December 2027 and Annex I systems to 2 August 2028. Rewrites Article 4: AI literacy becomes a best-efforts obligation. Adds a ban on generating child sexual abuse material or non-consensual intimate content (2 December 2026) and gives systems already on the market until 2 December 2026 to mark generated content. Extends SME relief to small mid-caps. The local corpus keeps the original version published in the OJ; Article 4 quotes refer to that version."],
+      ["Regulation (EU) 2026/1744", "Digital Omnibus on AI: simplification and postponed timetable for high-risk systems", "Published in the OJ on 24 July 2026, in force on 27 July 2026. Postpones Annex III high-risk systems to 2 December 2027 and Annex I systems to 2 August 2028. Rewrites Article 4: AI literacy becomes a best-efforts obligation. Adds two prohibitions, applicable since 2 December 2026: generating non-consensual intimate images and generating child sexual abuse material (Art. 5(1), points (ba) and (bb)) and gives systems already on the market until 2 December 2026 to mark generated content. Extends SME relief to small mid-caps. The local corpus keeps the original version published in the OJ; Article 4 quotes refer to that version."],
       ["Guidelines C(2025) 884", "Commission guidelines on prohibited AI practices", "Not binding, but the reference interpretation of Article 5."],
       ["GPAI Code of Practice", "Code of practice for general-purpose AI models", "Voluntary tool to demonstrate compliance with Articles 53 and 55: transparency, copyright, safety and security."]
     ]
