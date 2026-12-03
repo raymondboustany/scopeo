@@ -297,7 +297,7 @@ Chaque modification est vérifiée automatiquement avant d'être intégrée, et 
 
 | Étape | Contrôles |
 |---|---|
-| Qualité | Lint et types TypeScript, analyse du code Python (ruff), 214 tests avec seuil de couverture, construction et démarrage de l'image Docker |
+| Qualité | Lint et types TypeScript, analyse du code Python (ruff), 215 tests avec seuil de couverture, construction et démarrage de l'image Docker |
 | Code | Analyse statique CodeQL (TypeScript, Python, workflows) et règles de sécurité de ruff |
 | Secrets | Recherche de secrets sur tout l'historique du dépôt (gitleaks) |
 | Dépendances | npm audit et pip-audit, bloquants pour les dépendances livrées |
@@ -616,7 +616,7 @@ Every change is checked automatically before it is merged, and every version is 
 
 | Stage | Checks |
 |---|---|
-| Quality | TypeScript lint and types, Python code analysis (ruff), 214 tests with a coverage threshold, Docker image build and startup |
+| Quality | TypeScript lint and types, Python code analysis (ruff), 215 tests with a coverage threshold, Docker image build and startup |
 | Code | CodeQL static analysis (TypeScript, Python, workflows) and ruff security rules |
 | Secrets | Secret scanning over the whole repository history (gitleaks) |
 | Dependencies | npm audit and pip-audit, blocking for shipped dependencies |
