@@ -14,7 +14,7 @@ Plateforme open source de cadrage et de diagnostic réglementaire pour le **RGPD
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/raymondboustany/scopeo/badge)](https://scorecard.dev/viewer/?uri=github.com/raymondboustany/scopeo)
 [![Version](https://img.shields.io/github/v/release/raymondboustany/scopeo?label=version)](https://github.com/raymondboustany/scopeo/releases/latest)
 [![Licence MIT](https://img.shields.io/badge/licence-MIT-6d4aed)](LICENSE)
-[![Corpus](https://img.shields.io/badge/corpus-24%20sept.%202026-111827)](CHANGELOG.md)
+[![Corpus](https://img.shields.io/badge/corpus-2%20d%C3%A9c.%202026-111827)](CHANGELOG.md)
 
 **Français** · [English](#english)
 
