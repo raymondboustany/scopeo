@@ -42,7 +42,7 @@ Chaque modification passe par des contrôles automatiques avant d'être intégr�
 
 ### Vérifier une version publiée
 
-À partir de la prochaine version (les versions 1.0 et 1.1 ne sont pas signées), chaque archive et chaque image Docker sont signées sans clé avec [Sigstore](https://www.sigstore.dev/) par le workflow de publication du dépôt. Pour vérifier avec [cosign](https://docs.sigstore.dev/cosign/system_config/installation/) :
+Depuis la version 1.2.0 (les versions 1.0 et 1.1 ne sont pas signées), chaque archive et chaque image Docker sont signées sans clé avec [Sigstore](https://www.sigstore.dev/) par le workflow de publication du dépôt. Pour vérifier avec [cosign](https://docs.sigstore.dev/cosign/system_config/installation/) :
 
 ```bash
 # Archive portable : empreinte, puis signature
@@ -116,7 +116,7 @@ Every change goes through automated checks before it is merged: static code anal
 
 ### Verifying a published version
 
-From the next version on (versions 1.0 and 1.1 are not signed), every archive and Docker image is signed keylessly with [Sigstore](https://www.sigstore.dev/) by the repository's release workflow. To verify with [cosign](https://docs.sigstore.dev/cosign/system_config/installation/):
+Since version 1.2.0 (versions 1.0 and 1.1 are not signed), every archive and Docker image is signed keylessly with [Sigstore](https://www.sigstore.dev/) by the repository's release workflow. To verify with [cosign](https://docs.sigstore.dev/cosign/system_config/installation/):
 
 ```bash
 # Portable archive: checksum, then signature

@@ -235,7 +235,7 @@ class BodyLimit:
 
 app = FastAPI(
     title="Scopeo",
-    version="1.1.0",
+    version="1.2.0",
     description=(
         "Scopeo platform API. Authentication by session cookie (interface) or personal token `Authorization: Bearer scp_…` (integrations). "
         "API de la plateforme Scopeo. Authentification par cookie de session (interface) ou par jeton personnel `Authorization: Bearer scp_…` (intégrations)."

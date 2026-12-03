@@ -4,6 +4,66 @@
 
 **English.** Notable changes to the project are recorded here, in French then in English for each version. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows [semantic versioning](https://semver.org/). Regulatory corpus updates have their own heading.
 
+## [1.2.0] - 2026-12-03
+
+### Français
+
+#### Sécurité
+
+- Chaîne de développement sécurisée : analyse du code (CodeQL, ruff), recherche de secrets (gitleaks), audit des dépendances (npm audit, pip-audit), analyse de l'image Docker (Grype) et analyse dynamique (OWASP ZAP), à chaque modification et chaque semaine.
+- Versions signées sans clé (Sigstore), avec empreintes SHA-256, inventaire des composants (SBOM) et attestation de provenance de l'image. Les commandes de vérification figurent dans `SECURITY.md`.
+- React Router 7.18.7, qui corrige deux failles (GHSA-2rq8-3rm6-2w8f et GHSA-qhgm-jj2j-75wj). Elles concernent le rendu côté serveur, que Scopeo n'utilise pas.
+- Mot de passe provisoire de l'espace d'administration tiré sans biais.
+- pip retiré de l'image Docker finale.
+
+#### Corrections
+
+- L'échéancier affiche « aujourd'hui » au lieu de « dans 0 jour ».
+- Note au comité de direction : tous les astérisques des délais de notification sont retirés.
+
+#### Maintenance
+
+- Dépendances mises à jour, notamment FastAPI 0.165 et cryptography 51.
+- Actions GitHub et images Docker épinglées par empreinte, mises à jour mensuelles par Dependabot.
+- Modèle de menaces publié (`docs/threat-model.md`).
+- `LICENSE` ne contient plus que la licence MIT ; l'avertissement sur le contenu réglementaire est dans `NOTICE`.
+
+#### Corpus réglementaire
+
+- État du droit arrêté au 2 décembre 2026.
+- NIS2 : loi résilience adoptée par l'Assemblée nationale le 17 novembre 2026, commission mixte paritaire convoquée le 24 novembre ; proposition de modification ciblée de NIS2 (COM(2026) 13).
+- RGPD : position du Conseil du 21 octobre 2026 sur le volet « données » du Digital Omnibus.
+- AI Act : deux nouvelles interdictions et fin du délai de marquage des contenus générés au 2 décembre 2026.
+
+### English
+
+#### Security
+
+- Secure development pipeline: code analysis (CodeQL, ruff), secret scanning (gitleaks), dependency audit (npm audit, pip-audit), Docker image scanning (Grype) and dynamic analysis (OWASP ZAP), on every change and every week.
+- Versions signed keylessly (Sigstore), with SHA-256 checksums, software bill of materials (SBOM) and image provenance attestation. Verification commands are in `SECURITY.md`.
+- React Router 7.18.7, fixing two vulnerabilities (GHSA-2rq8-3rm6-2w8f and GHSA-qhgm-jj2j-75wj). They affect server-side rendering, which Scopeo does not use.
+- Unbiased random draw for the administration's temporary passwords.
+- pip removed from the final Docker image.
+
+#### Fixed
+
+- The timeline shows "today" instead of "in 0 days".
+- Executive summary: every asterisk is removed from notification delays.
+
+#### Maintenance
+
+- Dependencies updated, including FastAPI 0.165 and cryptography 51.
+- GitHub Actions and Docker images pinned by digest, monthly updates by Dependabot.
+- Threat model published (`docs/threat-model.md`).
+- `LICENSE` now contains only the MIT licence; the regulatory content notice is in `NOTICE`.
+
+#### Regulatory corpus
+
+- State of the law as of 2 December 2026.
+- NIS2: resilience bill adopted by the National Assembly on 17 November 2026, joint committee convened on 24 November; targeted NIS2 amendment proposal (COM(2026) 13).
+- GDPR: Council position of 21 October 2026 on the data strand of the Digital Omnibus.
+- AI Act: two new prohibitions and end of the marking grace period for generated content on 2 December 2026.
+
 ## [1.1.0] - 2026-09-25
 
 ### Français
@@ -119,6 +179,7 @@ Première version publique.
 - Textes officiels en français et en anglais (Journal officiel de l'UE) et ReCyF v2.5 (ANSSI) dans le dossier `texts/`.
 - État du droit arrêté au 24 septembre 2026.
 
+[1.2.0]: https://github.com/raymondboustany/scopeo/releases/tag/v1.2.0
 [1.1.0]: https://github.com/raymondboustany/scopeo/releases/tag/v1.1.0
 [1.0.0]: https://github.com/raymondboustany/scopeo/releases/tag/v1.0.0
 
