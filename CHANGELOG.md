@@ -20,6 +20,7 @@
 
 - L'échéancier affiche « aujourd'hui » au lieu de « dans 0 jour ».
 - Note au comité de direction : tous les astérisques des délais de notification sont retirés.
+- La page Rapport ne produit plus d'erreur dans la console du navigateur.
 
 #### Maintenance
 
@@ -49,6 +50,7 @@
 
 - The timeline shows "today" instead of "in 0 days".
 - Executive summary: every asterisk is removed from notification delays.
+- The Reports page no longer logs an error in the browser console.
 
 #### Maintenance
 

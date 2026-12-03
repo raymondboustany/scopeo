@@ -306,6 +306,15 @@ def test_les_reponses_portent_les_en_tetes_de_securite(client):
     assert r.headers["x-frame-options"] == "DENY"
 
 
+def test_la_politique_de_contenu_n_ouvre_aucune_connexion_exterieure(client):
+    csp = client.get("/").headers["content-security-policy"]
+    directives = dict(d.strip().split(" ", 1) for d in csp.split(";"))
+    # data: sert au moteur de mise en page des PDF, intégré à la page ; aucune origine externe.
+    assert directives["connect-src"] == "'self' data:"
+    assert directives["default-src"] == "'self'"
+    assert directives["frame-ancestors"] == "'none'"
+
+
 @pytest.fixture(autouse=True)
 def _reset_sessions():
     yield
