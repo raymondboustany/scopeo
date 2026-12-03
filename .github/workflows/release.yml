@@ -50,7 +50,7 @@ jobs:
           mkdir -p release/$NAME/server
           cp -r dist release/$NAME/
           cp -r server/app server/requirements.txt release/$NAME/server/
-          cp start.bat start.sh LICENSE README.md CHANGELOG.md release/$NAME/
+          cp start.bat start.sh LICENSE NOTICE README.md CHANGELOG.md release/$NAME/
           chmod +x release/$NAME/start.sh
           find release -name '__pycache__' -type d -prune -exec rm -rf {} +
           (cd release && zip -qr $NAME-portable.zip $NAME)

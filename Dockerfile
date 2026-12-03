@@ -1,7 +1,8 @@
 # syntax=docker/dockerfile:1
+# Images de base épinglées par empreinte ; Dependabot les met à jour chaque mois.
 
 # --- 1. Compilation de l'interface ------------------------------------------
-FROM node:22-alpine AS web
+FROM node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a AS web
 WORKDIR /build
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
@@ -11,7 +12,7 @@ COPY src ./src
 RUN npx vite build
 
 # --- 2. Serveur d'exécution -------------------------------------------------
-FROM python:3.12-slim AS runtime
+FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 AS runtime
 
 LABEL org.opencontainers.image.title="Scopeo" \
       org.opencontainers.image.description="Regulatory scoping platform for the GDPR, NIS2 (ReCyF), DORA, the CRA and the AI Act" \

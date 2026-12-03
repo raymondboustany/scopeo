@@ -302,7 +302,7 @@ Chaque modification est vérifiée automatiquement avant d'être intégrée, et 
 | Secrets | Recherche de secrets sur tout l'historique du dépôt (gitleaks) |
 | Dépendances | npm audit et pip-audit, bloquants pour les dépendances livrées |
 | Image et application | Vulnérabilités de l'image (Grype), analyse dynamique de l'application démarrée (OWASP ZAP) |
-| Chaîne d'approvisionnement | Actions GitHub épinglées par empreinte, droits minimaux par tâche, audit OpenSSF Scorecard |
+| Chaîne d'approvisionnement | Actions GitHub et images Docker épinglées par empreinte, mises à jour mensuelles des dépendances (Dependabot) après un délai de 7 jours, droits minimaux par tâche, audit OpenSSF Scorecard |
 | Publication | Archive et image signées sans clé (Sigstore), empreintes SHA-256, inventaire des composants (SBOM), attestation de provenance |
 
 Les analyses de sécurité tournent aussi chaque semaine, pour détecter les failles publiées entre deux modifications. Le [modèle de menaces](docs/threat-model.md) décrit les risques pris en compte ; [SECURITY.md](SECURITY.md) explique comment vérifier la signature d'une version.
@@ -321,7 +321,7 @@ Les contributions sont bienvenues, en particulier les **mises à jour du corpus*
 
 ## Licence
 
-Code publié sous licence [MIT](LICENSE). Les textes réglementaires restent la propriété de leurs auteurs ; leurs conditions de réutilisation figurent dans [texts/README.md](texts/README.md). Les intitulés des contrôles ISO/IEC 27001 sont cités tels qu'ils sont documentés publiquement ; le texte de la norme n'est pas reproduit.
+Code publié sous licence [MIT](LICENSE). Les textes réglementaires restent la propriété de leurs auteurs ; leurs conditions de réutilisation figurent dans [texts/README.md](texts/README.md). Les intitulés des contrôles ISO/IEC 27001 sont cités tels qu'ils sont documentés publiquement ; le texte de la norme n'est pas reproduit. L'avertissement sur le contenu réglementaire figure dans [NOTICE](NOTICE).
 
 ---
 
@@ -621,7 +621,7 @@ Every change is checked automatically before it is merged, and every version is 
 | Secrets | Secret scanning over the whole repository history (gitleaks) |
 | Dependencies | npm audit and pip-audit, blocking for shipped dependencies |
 | Image and application | Image vulnerabilities (Grype), dynamic analysis of the running application (OWASP ZAP) |
-| Supply chain | GitHub Actions pinned by digest, least-privilege permissions per job, OpenSSF Scorecard audit |
+| Supply chain | GitHub Actions and Docker images pinned by digest, monthly dependency updates (Dependabot) after a 7-day delay, least-privilege permissions per job, OpenSSF Scorecard audit |
 | Release | Archive and image signed keylessly (Sigstore), SHA-256 checksums, software bill of materials (SBOM), provenance attestation |
 
 Security checks also run every week, to catch vulnerabilities published between two changes. The [threat model](docs/threat-model.md#threat-model) describes the risks taken into account; [SECURITY.md](SECURITY.md#security-policy) explains how to verify a version's signature.
@@ -640,4 +640,4 @@ Contributions are welcome, especially **corpus updates**, to be reported with an
 
 ## Licence
 
-Code released under the [MIT](LICENSE) licence. Regulatory texts remain the property of their authors; their reuse conditions are listed in [texts/README.md](texts/README.md). ISO/IEC 27001 control titles are cited as publicly documented; the text of the standard is not reproduced.
+Code released under the [MIT](LICENSE) licence. Regulatory texts remain the property of their authors; their reuse conditions are listed in [texts/README.md](texts/README.md). ISO/IEC 27001 control titles are cited as publicly documented; the text of the standard is not reproduced. The regulatory content notice is in [NOTICE](NOTICE).

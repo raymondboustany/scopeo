@@ -1,0 +1,54 @@
+# Mises à jour des dépendances, une fois par mois, regroupées par écosystème.
+# Chaque pull request passe les mêmes contrôles que les autres avant de pouvoir être fusionnée.
+# Une nouvelle version n'est proposée qu'après 7 jours, le temps qu'une version piégée soit repérée.
+# Monthly dependency updates, grouped per ecosystem. Each pull request goes through the same
+# checks as any other before it can be merged. A new version is only proposed after 7 days.
+
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      interface:
+        update-types: [minor, patch]
+    open-pull-requests-limit: 5
+
+  - package-ecosystem: pip
+    directory: /server
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      serveur:
+        update-types: [minor, patch]
+    open-pull-requests-limit: 5
+
+  # Seules les empreintes de Node 22 et de Python 3.12 sont mises à jour : changer de version
+  # du langage reste une décision manuelle, testée à part.
+  # Only Node 22 and Python 3.12 digests are updated: moving to a new language version stays manual.
+  - package-ecosystem: docker
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    ignore:
+      - dependency-name: node
+        update-types: [version-update:semver-major]
+      - dependency-name: python
+        update-types: [version-update:semver-major, version-update:semver-minor]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ['*']
