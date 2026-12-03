@@ -42,7 +42,7 @@
     "d3-zoom": "^3.0.0",
     "fuse.js": "^7.1.0",
     "lucide-react": "^1.48.0",
-    "motion": "^13.4.4",
+    "motion": "^14.14.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "react-router-dom": "^7.1.5",
