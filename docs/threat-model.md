@@ -34,14 +34,14 @@ Ce document décrit ce que Scopeo protège, contre quelles menaces et par quelle
 | Usurpation d'identité | Vol ou devinette d'un mot de passe | bcrypt, mot de passe robuste imposé, freinage des échecs, double authentification TOTP avec refus du rejeu |
 | Usurpation d'identité | Détournement de la connexion unique | PKCE, `state` lié au navigateur, nonce, validation complète du jeton d'identité, aucun rapprochement de comptes par le seul courriel |
 | Altération | Requête intersites qui modifie des données | En-tête anti-CSRF exigé pour chaque écriture, cookie `SameSite=Strict` |
-| Altération | Version publiée modifiée | Actions GitHub épinglées par empreinte, construction sans cache, signature Sigstore, empreintes SHA-256, attestation de provenance |
+| Altération | Version publiée modifiée | Actions GitHub et images Docker épinglées par empreinte, construction sans cache, signature Sigstore, empreintes SHA-256, attestation de provenance |
 | Répudiation | Action d'administration contestée | Journal des actions d'administration et des événements de sécurité des comptes |
 | Divulgation | Lecture des entités d'un autre profil | Contrôle de propriété par le serveur à chaque requête ; l'administrateur n'accède jamais aux cadrages |
 | Divulgation | Fuite d'un secret en base ou dans le code | Chiffrement Fernet au repos, recherche de secrets sur tout l'historique (gitleaks) |
 | Divulgation | Écoute du réseau | HTTPS obligatoire en équipe, cookie `Secure`, HSTS |
 | Déni de service | Requêtes volumineuses ou répétées | Taille limitée avant lecture (2 Mo, 5 Mo pour une déclaration d'applicabilité), freinage des connexions et des sessions invitées |
 | Élévation de privilèges | Accès à l'administration sans le rôle | Rôle vérifié par le serveur sur chaque route `/api/admin`, au moins un administrateur actif garanti |
-| Élévation de privilèges | Faille dans une dépendance | npm audit, pip-audit et Grype à chaque modification et chaque semaine |
+| Élévation de privilèges | Faille dans une dépendance | npm audit, pip-audit et Grype à chaque modification et chaque semaine, mises à jour mensuelles par Dependabot |
 
 ## Risques acceptés
 
@@ -90,14 +90,14 @@ This document describes what Scopeo protects, against which threats and with whi
 | Spoofing | Password theft or guessing | bcrypt, strong password enforced, throttled failures, TOTP two-factor authentication with replay refused |
 | Spoofing | Single sign-on hijacking | PKCE, `state` bound to the browser, nonce, full ID token validation, accounts never matched by email alone |
 | Tampering | Cross-site request changing data | Anti-CSRF header required on every write, `SameSite=Strict` cookie |
-| Tampering | Modified published version | GitHub Actions pinned by digest, cache-free build, Sigstore signature, SHA-256 checksums, provenance attestation |
+| Tampering | Modified published version | GitHub Actions and Docker images pinned by digest, cache-free build, Sigstore signature, SHA-256 checksums, provenance attestation |
 | Repudiation | Disputed administration action | Log of administration actions and account security events |
 | Information disclosure | Reading another profile's entities | Ownership checked by the server on every request; administrators never access scoping data |
 | Information disclosure | Secret leaked in the database or the code | Fernet encryption at rest, secret scanning over the whole history (gitleaks) |
 | Information disclosure | Network eavesdropping | HTTPS required for teams, `Secure` cookie, HSTS |
 | Denial of service | Large or repeated requests | Size limited before reading (2 MB, 5 MB for a Statement of Applicability), throttled sign-ins and guest sessions |
 | Elevation of privilege | Administration access without the role | Role checked by the server on every `/api/admin` route, at least one active administrator guaranteed |
-| Elevation of privilege | Vulnerable dependency | npm audit, pip-audit and Grype on every change and every week |
+| Elevation of privilege | Vulnerable dependency | npm audit, pip-audit and Grype on every change and every week, monthly updates by Dependabot |
 
 ## Accepted risks
 

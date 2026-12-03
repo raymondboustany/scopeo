@@ -137,7 +137,10 @@ export default function TimelinePage() {
           <span className="text-ink-2">{tr(`Prochain jalon pour ${entity?.name ?? 'vous'} :`, `Next milestone for ${entity?.name ?? 'you'}:`)}</span>
           <span className="font-medium text-ink">{nearest.title}</span>
           <span className="ml-auto font-mono text-2xs text-accent">
-            {formatDate(nearest.date)} · {tr(`dans ${nearestDays} ${plural(nearestDays, 'jour', 'jours')}`, `in ${nearestDays} ${plural(nearestDays, 'day', 'days')}`)}
+            {formatDate(nearest.date)} ·{' '}
+            {nearestDays === 0
+              ? tr("aujourd'hui", 'today')
+              : tr(`dans ${nearestDays} ${plural(nearestDays, 'jour', 'jours')}`, `in ${nearestDays} ${plural(nearestDays, 'day', 'days')}`)}
           </span>
         </button>
       ) : null}
@@ -195,8 +198,8 @@ export default function TimelinePage() {
           </ul>
           <Callout tone="caution" className="mt-4" title={tr('NIS2 toujours pas transposée', 'NIS2 still not transposed')}>
             {tr(
-              `La directive devait être transposée au 17 octobre 2024. Au ${CORPUS_DATE_LONG}, le projet de loi résilience n'est pas promulgué ; l'examen en séance publique est prévu à partir du 7 octobre. Le ReCyF, publié en mars 2026, fixe déjà le contenu attendu : il n'y a pas lieu d'attendre la loi pour s'y préparer.`,
-              `The directive was due to be transposed by 17 October 2024. As of ${CORPUS_DATE_LONG}, the French resilience bill has not been enacted; the plenary debate is scheduled from 7 October. The ReCyF, published in March 2026, already sets out what is expected: there is no need to wait for the law to prepare.`,
+              `La directive devait être transposée au 17 octobre 2024. Au ${CORPUS_DATE_LONG}, le projet de loi résilience n'est pas promulgué : adopté par l'Assemblée nationale le 17 novembre 2026, il attend la commission mixte paritaire. Le ReCyF, publié en mars 2026, fixe déjà le contenu attendu : il n'y a pas lieu d'attendre la loi pour s'y préparer.`,
+              `The directive was due to be transposed by 17 October 2024. As of ${CORPUS_DATE_LONG}, the French resilience bill has not been enacted: adopted by the National Assembly on 17 November 2026, it awaits the joint committee of both chambers. The ReCyF, published in March 2026, already sets out what is expected: there is no need to wait for the law to prepare.`,
             )}
           </Callout>
         </aside>

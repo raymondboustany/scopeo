@@ -7,7 +7,7 @@ import EN_REGULATIONS from '@/i18n/en/regulations.json'
  *
  * Toutes les dates, références et plafonds de sanction sont repris des textes
  * publiés au Journal officiel de l'Union européenne. L'état de transposition
- * française est arrêté au 24 septembre 2026.
+ * française est arrêté au 2 décembre 2026.
  */
 
 export const REGULATIONS: Record<RegulationId, Regulation> = {
@@ -81,7 +81,7 @@ export const REGULATIONS: Record<RegulationId, Regulation> = {
         date: '2025-11-19',
         status: 'projet',
         url: 'https://www.europarl.europa.eu/legislative-train/theme-a-new-plan-for-europe-s-sustainable-prosperity-and-competitiveness/file-digital-package',
-        note: "Volet « données » toujours en négociation au 24 septembre 2026. Le Comité européen et le Contrôleur européen de la protection des données ont rendu l'avis conjoint 2/2026 le 11 février 2026. À surveiller : définition de la donnée personnelle, régime des cookies, base juridique de l'intérêt légitime.",
+        note: "Volet « données » toujours en négociation au 2 décembre 2026 : le Conseil a arrêté sa position le 21 octobre 2026, le Parlement européen n'a pas encore adopté la sienne et les négociations entre les deux n'ont pas commencé. Le Comité européen et le Contrôleur européen de la protection des données ont rendu l'avis conjoint 2/2026 le 11 février 2026. À surveiller : définition de la donnée personnelle, régime des cookies, base juridique de l'intérêt légitime.",
       },
     ],
     articleCount: 99,
@@ -116,8 +116,8 @@ export const REGULATIONS: Record<RegulationId, Regulation> = {
     frAuthorities: ['ANSSI'],
     frenchStatus: {
       status: 'en_cours',
-      label: "Non transposée au 24 septembre 2026",
-      note: "Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, déposé au Sénat le 15 octobre 2024, y a été adopté en première lecture le 12 mars 2025, puis adopté en commission spéciale à l'Assemblée nationale le 10 septembre 2025. La conférence des présidents du 22 septembre 2026 a inscrit l'examen en séance publique à partir du 7 octobre 2026. La France reste en retard de transposition ; l'ANSSI a toutefois publié le ReCyF, qui fixe les objectifs de sécurité attendus.",
+      label: "Non transposée au 2 décembre 2026",
+      note: "Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, déposé au Sénat le 15 octobre 2024, y a été adopté en première lecture le 12 mars 2025, puis adopté en commission spéciale à l'Assemblée nationale le 10 septembre 2025. Examiné en séance publique les 9 et 10 novembre 2026, il a été adopté en première lecture par l'Assemblée nationale le 17 novembre 2026 (464 voix contre 64), après suppression de l'article 16 bis relatif au chiffrement. Une commission mixte paritaire a été convoquée le 24 novembre 2026 ; sa date de réunion n'est pas encore connue. La France reste en retard de transposition ; l'ANSSI a toutefois publié le ReCyF, qui fixe les objectifs de sécurité attendus.",
       url: 'https://www.legifrance.gouv.fr/dossierlegislatif/JORFDOLE000050320631/',
     },
     sanctions: [
@@ -173,6 +173,15 @@ export const REGULATIONS: Record<RegulationId, Regulation> = {
         status: 'adopte',
         url: 'https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf',
         note: "Publié par l'ANSSI. Traduit NIS2 en 20 objectifs de sécurité et 152 moyens acceptables de conformité, avec une applicabilité distincte pour les entités importantes et essentielles. Document de travail tant que la loi de transposition et ses décrets ne sont pas publiés.",
+      },
+      {
+        reference: 'COM(2026) 13',
+        title: "Proposition de directive modifiant NIS2 : mesures de simplification et alignement sur le règlement sur la cybersécurité",
+        kind: 'reglement_execution',
+        date: '2026-01-20',
+        status: 'projet',
+        url: 'https://digital-strategy.ec.europa.eu/en/library/proposal-directive-regards-simplification-measures-and-alignment-cybersecurity-act',
+        note: "Présentée avec la révision du règlement sur la cybersécurité (COM(2026) 11). Au 2 décembre 2026, la commission ITRE du Parlement européen n'a pas encore voté et le Conseil n'a pas arrêté de position. Le texte peut encore évoluer : la directive (UE) 2022/2555 et sa transposition nationale restent la référence.",
       },
     ],
     articleCount: 46,
@@ -425,7 +434,7 @@ export const REGULATIONS: Record<RegulationId, Regulation> = {
         date: '2026-07-08',
         status: 'en_vigueur',
         url: 'https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R1744',
-        note: "Publié au JO le 24 juillet 2026, en vigueur le 27 juillet 2026. Reporte les systèmes à haut risque de l'annexe III au 2 décembre 2027 et ceux de l'annexe I au 2 août 2028. Réécrit l'article 4 : la maîtrise de l'IA devient une obligation de moyens. Ajoute une interdiction visant la génération de contenus pédopornographiques ou intimes non consentis (2 décembre 2026) et accorde jusqu'au 2 décembre 2026 aux systèmes déjà sur le marché pour le marquage des contenus générés. Étend les allègements des PME aux petites entreprises à moyenne capitalisation. Le corpus local conserve la version initiale publiée au JO ; les citations de l'article 4 renvoient à cette version.",
+        note: "Publié au JO le 24 juillet 2026, en vigueur le 27 juillet 2026. Reporte les systèmes à haut risque de l'annexe III au 2 décembre 2027 et ceux de l'annexe I au 2 août 2028. Réécrit l'article 4 : la maîtrise de l'IA devient une obligation de moyens. Ajoute deux interdictions, applicables depuis le 2 décembre 2026 : la génération d'images intimes non consenties et celle de contenus pédocriminels (art. 5, § 1, points ba et bb) et accorde jusqu'au 2 décembre 2026 aux systèmes déjà sur le marché pour le marquage des contenus générés. Étend les allègements des PME aux petites entreprises à moyenne capitalisation. Le corpus local conserve la version initiale publiée au JO ; les citations de l'article 4 renvoient à cette version.",
       },
       {
         reference: 'Lignes directrices C(2025) 884',

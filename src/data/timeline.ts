@@ -11,7 +11,7 @@ import EN from '@/i18n/en/timeline.json'
  * sans la supprimer ; et les échéances récurrentes, qui structurent le plan
  * de charge annuel.
  *
- * Arrêté au 24 septembre 2026.
+ * Arrêté au 2 décembre 2026.
  */
 const TIMELINE_FR: TimelineEvent[] = [
   {
@@ -54,7 +54,7 @@ const TIMELINE_FR: TimelineEvent[] = [
     regulation: 'NIS2',
     title: "Échéance de transposition de NIS2",
     detail:
-      "Date limite pour l'adoption des dispositions nationales. La France ne l'a pas respectée : au 24 septembre 2026, le projet de loi résilience n'est toujours pas promulgué.",
+      "Date limite pour l'adoption des dispositions nationales. La France ne l'a pas respectée : au 2 décembre 2026, le projet de loi résilience n'est toujours pas promulgué.",
     kind: 'transposition',
   },
   {
@@ -148,6 +148,24 @@ const TIMELINE_FR: TimelineEvent[] = [
     kind: 'projet',
   },
   {
+    id: 'TL-OMNIBUS-CONSEIL',
+    date: '2026-10-21',
+    regulation: 'RGPD',
+    title: "Position du Conseil sur le volet « données » du Digital Omnibus",
+    detail:
+      "Le Conseil arrête sa position de négociation sur les modifications du RGPD, des règles sur les cookies et du signalement des incidents. Les négociations avec le Parlement européen commenceront quand celui-ci aura adopté la sienne. Rien ne change pour l'instant : le RGPD actuel s'applique.",
+    kind: 'projet',
+  },
+  {
+    id: 'TL-NIS2-REVISION',
+    date: '2026-01-20',
+    regulation: 'NIS2',
+    title: "Proposition de modification ciblée de NIS2",
+    detail:
+      "La Commission propose de simplifier NIS2 et de l'aligner sur la révision du règlement sur la cybersécurité, présentée le même jour. Le texte est en discussion au Parlement européen et au Conseil ; NIS2 et sa transposition nationale restent la référence.",
+    kind: 'projet',
+  },
+  {
     id: 'TL-EDPB-AVIS',
     date: '2026-02-11',
     regulation: 'RGPD',
@@ -209,10 +227,10 @@ const TIMELINE_FR: TimelineEvent[] = [
   },
   {
     id: 'TL-FR-AN',
-    date: '2026-10-07',
+    date: '2026-11-17',
     regulation: 'NIS2',
-    title: "Examen du projet de loi résilience à l'Assemblée nationale",
-    detail: "La conférence des présidents du 22 septembre 2026 a inscrit le texte transposant NIS2 à l'ordre du jour de la séance publique à partir du 7 octobre. C'est le premier signal concret d'un calendrier de mise en conformité exigible en France.",
+    title: "Adoption de la loi résilience par l'Assemblée nationale",
+    detail: "Après l'examen en séance publique des 9 et 10 novembre, l'Assemblée nationale adopte en première lecture, par 464 voix contre 64, le texte transposant NIS2, modifié par rapport à la version du Sénat. L'article 16 bis sur le chiffrement est supprimé. Une commission mixte paritaire est convoquée le 24 novembre pour arrêter un texte commun.",
     kind: 'transposition',
   },
   {
@@ -225,11 +243,11 @@ const TIMELINE_FR: TimelineEvent[] = [
   },
   {
     id: 'TL-FR-LOI',
-    date: '2026-12-31',
+    date: '2027-01-31',
     regulation: 'TRANSVERSE',
     title: "Promulgation attendue de la loi résilience",
     detail:
-      "Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité transpose NIS2, la directive sur la résilience des entités critiques (CER) et la directive d'accompagnement de DORA. Après l'examen en séance publique prévu à partir du 7 octobre, suivront la navette, les décrets d'application et le ReCyF définitif. Date indicative.",
+      "Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité transpose NIS2, la directive sur la résilience des entités critiques (CER) et la directive d'accompagnement de DORA. Adopté par le Sénat puis par l'Assemblée nationale, le texte doit encore passer en commission mixte paritaire, convoquée le 24 novembre 2026, avant le vote final et la promulgation. Suivront les décrets d'application et le ReCyF définitif. Date indicative : aucune date officielle n'est fixée.",
     kind: 'projet',
   },
   {
@@ -285,8 +303,8 @@ const TIMELINE_FR: TimelineEvent[] = [
     id: 'TL-AI-OMNI-DEC',
     date: '2026-12-02',
     regulation: 'AIACT',
-    title: 'Nouvelle interdiction et fin du délai de marquage',
-    detail: "Interdiction des systèmes générant des contenus pédopornographiques ou intimes non consentis, et fin du délai accordé aux systèmes déjà sur le marché pour marquer les contenus qu'ils génèrent.",
+    title: 'Nouvelles interdictions et fin du délai de marquage',
+    detail: "Deux interdictions s'appliquent (art. 5, § 1, points ba et bb) : les systèmes générant des images intimes non consenties et ceux générant des contenus pédocriminels. Fin du délai accordé aux systèmes génératifs mis sur le marché avant le 2 août 2026 pour marquer les contenus qu'ils produisent (art. 111, § 4).",
     kind: 'echeance',
     appliesWhen: [{ key: 'ia_roles', op: 'has', value: ['fournisseur', 'deployeur', 'importateur'], label: "Fournisseur, déployeur ou importateur de systèmes d'IA" }],
   },
