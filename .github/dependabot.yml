@@ -15,6 +15,11 @@ updates:
     groups:
       interface:
         update-types: [minor, patch]
+    # TypeScript 7 fait échouer les types et la construction : le passage se fera à part, testé.
+    # TypeScript 7 breaks type checking and the build: the move will be done separately, tested.
+    ignore:
+      - dependency-name: typescript
+        update-types: [version-update:semver-major]
     open-pull-requests-limit: 5
 
   - package-ecosystem: pip
