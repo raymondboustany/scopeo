@@ -12,7 +12,7 @@ COPY src ./src
 RUN npx vite build
 
 # --- 2. Serveur d'exécution -------------------------------------------------
-FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 AS runtime
+FROM python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 AS runtime
 
 LABEL org.opencontainers.image.title="Scopeo" \
       org.opencontainers.image.description="Regulatory scoping platform for the GDPR, NIS2 (ReCyF), DORA, the CRA and the AI Act" \
